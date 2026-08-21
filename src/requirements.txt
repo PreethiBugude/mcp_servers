@@ -1,0 +1,3 @@
+fastmcp
+langchain
+langchain_mcp_adapters
